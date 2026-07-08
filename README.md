@@ -23,6 +23,28 @@ Digital Abdulhadi v2 is a production-ready AI assistant application that demonst
 
 ---
 
+## 📸 Screenshots
+
+### Welcome Screen
+![Welcome Screen](Screenshots/welcome.png)
+
+### Chat Response & Safety Block
+![Chat and Safety](Screenshots/chat-response.png)
+
+### Safety Classifier in Action
+![Safety Block](Screenshots/safety-block.png)
+
+### Email Task Card in Chat
+![Email Task Card](Screenshots/email-task-card.png)
+
+### Email Review & Approval Modal
+![Email Modal](Screenshots/email-modal.png)
+
+### Developer Debug Panel — Cognitive Analysis
+![Debug Panel](Screenshots/debug-panel.png)
+
+---
+
 ## Architecture
 
 ```
@@ -116,6 +138,14 @@ digital-abdulhadi/
 │   │       └── DebugPanel.tsx   # Developer cognitive debug panel
 │   ├── package.json
 │   └── .env.example
+│
+├── Screenshots/
+│   ├── welcome.png
+│   ├── chat-response.png
+│   ├── safety-block.png
+│   ├── email-task-card.png
+│   ├── email-modal.png
+│   └── debug-panel.png
 │
 └── README.md
 ```
@@ -246,7 +276,7 @@ Open **http://localhost:3000**
 **Abdulhadi Al-Shreef**
 
 - GitHub: [@Abdulhadi-Alsharif](https://github.com/Abdulhadi-Alsharif)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- LinkedIn: [abdulhadialsharif](https://linkedin.com/in/abdulhadialsharif)
 
 ---
 
